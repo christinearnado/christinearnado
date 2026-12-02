@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christine Arnado | Personal Portfolio</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff5f8;
+            color: #444;
+        }
+
+        /* HEADER */
+        header {
+            background-color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: #e75480;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #e75480;
+        }
+
+        /* HOME */
+        #home {
+            background-color: #ffe4ec;
+            padding: 100px 10%;
+            min-height: 85vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .home-content {
+            max-width: 550px;
+        }
+
+        .home-content h1 {
+            font-size: 45px;
+            color: #d94f82;
+            margin-bottom: 15px;
+        }
+
+        .home-content h2 {
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .home-content p {
+            line-height: 1.8;
+        }
+
+        /* PROFILE IMAGE */
+        .profile-container {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            border: 8px solid white;
+            box-shadow: 0 5px 20px rgba(217,79,130,0.3);
+            overflow: hidden;
+            background-color: #f8c4d5;
+            flex-shrink: 0;
+        }
+
+        .profile-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: #e75480;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #c93e6c;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 80px 10%;
+            min-height: 50vh;
+        }
+
+        h2 {
+            color: #d94f82;
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 30px;
+        }
+
+        p {
+            line-height: 1.8;
+        }
+
+        /* ABOUT */
+        #about {
+            background-color: white;
+            text-align: center;
+        }
+
+        #about p {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        /* SKILLS */
+        #skills {
+            background-color: #fff5f8;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .skill {
+            background-color: white;
+            color: #d94f82;
+            padding: 18px 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        /* PROJECTS */
+        #projects {
+            background-color: white;
+        }
+
+        .project-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .project {
+            background-color: #ffe4ec;
+            padding: 25px;
+            border-radius: 12px;
+            width: 280px;
+            text-align: center;
+        }
+
+        .project h3 {
+            color: #d94f82;
+            margin-bottom: 15px;
+        }
+
+        /* CONTACT */
+        #contact {
+            background-color: #fff5f8;
+            text-align: center;
+        }
+
+        #contact p {
+            margin: 12px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #e75480;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 600px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                margin: 5px;
+                display: inline-block;
+                font-size: 14px;
+            }
+
+            #home {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 70px 7%;
+                gap: 30px;
+            }
+
+            .home-content h1 {
+                font-size: 32px;
+            }
+
+            .profile-container {
+                width: 210px;
+                height: 210px;
+            }
+
+            section {
+                padding: 60px 7%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo">Christine Arnado.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HOME SECTION WITH PROFILE -->
+    <section id="home">
+
+        <div class="home-content">
+
+            <h1>Hello, I'm Christine Arnado!</h1>
+
+            <h2>Welcome to My Personal Portfolio</h2>
+
+            <p>
+                A second-year college student at
+                Cebu Technological University.
+                Passionate about learning, improving,
+                and discovering new opportunities.
+            </p>
+
+            <a href="#about" class="button">
+                Get to Know Me
+            </a>
+
+        </div>
+
+        <!-- PROFILE PICTURE -->
+        <div class="profile-container">
+
+            <img src="images/profile.jpg"
+                 alt="Christine Arnado Profile Picture">
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            Hello! I'm Christine Arnado, a second-year
+            college student at Cebu Technological University.
+            I am a dedicated and motivated student who enjoys
+            learning new things, developing my skills, and
+            exploring opportunities that will help me grow
+            personally and academically.
+
+            <br><br>
+
+            I believe that every experience is an opportunity
+            to learn and improve. I am willing to face challenges,
+            work with others, and gain new knowledge that will
+            prepare me for my future career. My goal is to become
+            a successful professional and use my knowledge and
+            abilities to make a positive impact.
+        </p>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">Communication</div>
+            <div class="skill">Teamwork</div>
+            <div class="skill">Problem Solving</div>
+            <div class="skill">Time Management</div>
+            <div class="skill">Basic Computer Skills</div>
+            <div class="skill">Willingness to Learn</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project">
+                <h3>Project 1</h3>
+                <p>Add your first school project here.</p>
+            </div>
+
+            <div class="project">
+                <h3>Project 2</h3>
+                <p>Add your second school project here.</p>
+            </div>
+
+            <div class="project">
+                <h3>Project 3</h3>
+                <p>Add your third school project here.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>Email: arnadooochristine@gmail.com</p>
+
+        <p>
+            Location: San Jose, Catmon, Cebu, Philippines
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 Christine Arnado.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
